@@ -1,0 +1,111 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header {
+    background-color: #e9432f;
+    padding: 12px;
+}
+strong {
+    color: #ffff;
+    margin: 30px;
+}
+
+/*.Sign {
+    margin: auto;
+    width: 320px;
+    height: 380px;
+    background-color: #fdfdfd;
+    box-shadow: 0px 2px  #afafaf;
+    border-radius: 5px;
+    margin-top: 100px;
+    position: relative;
+    text-align: center;
+    font-weight: bold;
+}*/
+
+fieldset {
+    margin: auto;
+    width: 320px;
+    height: 420px;
+    background-color: #fdfdfd;
+    border-radius: 5px;
+    margin-top: 50px;
+    position: relative;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0px 2px #d4d4d4;
+    border: 1px solid#e4e4e4;
+}
+input {
+    margin-top: 20px;
+    width: 250px;
+    height: 30px;
+    text-align: center;
+}
+.checkbox {
+    float: left;
+    margin-left: -85px;
+    height: 20px;
+}
+.pp {
+    margin-top: 22px;
+    margin-left: -100px;
+    float: left;
+}
+hr {
+    width: 210px;
+    border: 1px solid #e4e4e4;
+}
+button {
+    display: block;
+    margin-top: 70px;
+    margin-left: 40px;
+    height: 40px;
+    width: 240px;
+    border-radius: 20px;
+    border: none;
+    background-color: #35a8df;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+ .input-group {
+    position: relative;
+ }
+ .icon {
+    position: absolute;
+    top:30px;
+    margin-left: 10px;
+ }
+.fa-envelope {
+    color: #35a8df;
+    display: absolute;
+    left: 30px;
+
+}
+.fa-key {
+    color: #35a8df;
+    display: absolute;
+    left: 30px;
+    position: absolute;
+    top:152px;
+    margin-left: 20px;
+}
+.fa-eye {
+    color: #35a8df;
+    display: absolute;
+    right: 30px;
+    position: absolute;
+    top:152px;
+    margin-right: 20px;
+}
+footer {
+    background-color: #35a8df;
+    padding: 12px;
+    text-align: center;
+    color: #fff;
+    margin-top: 75px;
+    font-weight: bold;
+}

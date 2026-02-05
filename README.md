@@ -42,3 +42,7 @@ You only need a web browser like Chrome, or Edge to view this project. No specia
 
 ## Author 
 GATETE LOIC Tekla
+
+## Screenshot
+
+<img width="1366" height="768" alt="Screenshot (367)" src="https://github.com/user-attachments/assets/dc0de3bc-9614-4487-a5c4-584693a22931" />
